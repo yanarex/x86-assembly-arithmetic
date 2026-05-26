@@ -1,0 +1,12 @@
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.sdf
+*.suo
+*.db
+*.db-shm
+*.db-wal
+.vs/
+Debug/
+x64/
